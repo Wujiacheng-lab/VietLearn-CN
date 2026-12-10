@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+  <meta name="theme-color" content="#176b55" />
+  <meta name="description" content="面向中文零基础学习者的河内越南语学习助手" />
+  <link rel="manifest" href="/manifest.webmanifest" />
+  <link rel="icon" href="/icons/icon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="/styles.css" />
+  <title>越南语学习助手 · VietLearn CN</title>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand"><div class="brand-mark">越</div><div><div class="brand-name">VietLearn <span>CN</span></div><div class="brand-sub">河内口音 · 中文零基础</div></div></div>
+      <button class="icon-btn" id="settingsBtn" aria-label="设置">⚙</button>
+    </header>
+
+    <main id="mainView">
+      <section class="hero">
+        <div class="hero-copy"><div class="eyebrow">XIN CHÀO · 你好</div><h1>每天学一点，<br><em>开口说越南语。</em></h1><p>从发音、声调到真实生活对话，循序渐进。</p><button class="primary-btn" id="continueBtn">继续今天的学习 <span>→</span></button></div>
+        <div class="hero-art" aria-hidden="true"><div class="sun"></div><div class="speech-bubble">Xin chào!</div><div class="book">文</div><div class="leaf leaf-a"></div><div class="leaf leaf-b"></div></div>
+      </section>
+
+      <section class="stats-grid">
+        <div class="stat-card"><div class="stat-icon mint">🔥</div><div><strong id="streak">0 天</strong><small>连续学习</small></div></div>
+        <div class="stat-card"><div class="stat-icon peach">📚</div><div><strong id="learned">0 / 8</strong><small>已完成课程</small></div></div>
+        <div class="stat-card"><div class="stat-icon lilac">⭐</div><div><strong id="points">0 XP</strong><small>学习积分</small></div></div>
+      </section>
+
+      <section class="section-block"><div class="section-heading"><div><div class="eyebrow dark">YOUR LEARNING PATH</div><h2>你的学习路线</h2></div><span class="muted" id="courseProgress">0% 完成</span></div><div class="progress-track"><div id="progressBar"></div></div><div id="courseList" class="course-list"></div></section>
+
+      <section class="section-block quick-section"><div class="section-heading"><div><div class="eyebrow dark">PRACTICE EVERY DAY</div><h2>快速练习</h2></div></div><div class="quick-grid"><button class="quick-card" data-tab="tones"><span class="quick-emoji">🎵</span><b>六声调训练</b><small>听音辨调，打好基础</small></button><button class="quick-card" data-tab="words"><span class="quick-emoji">🧠</span><b>每日单词</b><small>高频词汇记忆</small></button><button class="quick-card" data-tab="phrases"><span class="quick-emoji">💬</span><b>情景短句</b><small>生活中马上能用</small></button><button class="quick-card" data-tab="chat"><span class="quick-emoji">🤖</span><b>AI 对话</b><small>模拟真实交流</small></button></div></section>
+    </main>
+
+    <main id="subView" class="hidden"></main>
+
+    <nav class="bottom-nav">
+      <button class="nav-item active" data-page="home"><span>⌂</span><small>首页</small></button>
+      <button class="nav-item" data-page="learn"><span>▤</span><small>课程</small></button>
+      <button class="nav-item" data-page="words"><span>✧</span><small>单词</small></button>
+      <button class="nav-item" data-page="chat"><span>◌</span><small>对话</small></button>
+      <button class="nav-item" data-page="me"><span>☻</span><small>我的</small></button>
+    </nav>
+  </div>
+  <div id="toast" class="toast" role="status"></div>
+  <script src="/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,11 @@
+{
+  "name": "越南语学习助手 VietLearn CN",
+  "short_name": "VietLearn",
+  "description": "中文零基础学习河内越南语",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fbfcfa",
+  "theme_color": "#176b55",
+  "orientation": "portrait",
+  "icons": [{"src":"/icons/icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}

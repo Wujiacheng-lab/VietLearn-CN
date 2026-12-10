@@ -1,0 +1,7 @@
+{
+  "appId": "com.vietlearn.cn",
+  "appName": "VietLearn CN",
+  "webDir": ".",
+  "bundledWebRuntime": false,
+  "server": { "androidScheme": "https" }
+}
