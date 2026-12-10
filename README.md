@@ -43,3 +43,4 @@
 7. 若要在 APK 内使用 AI，在 App 设置里填入已部署的 Vercel 服务 HTTPS 域名；API key 只保存在 Vercel 服务端环境变量。
 
 注意：Capacitor Android 工程由 `npx cap add android` 生成；当前 ZIP 不包含 Android SDK、Gradle 缓存或签名密钥，也没有预编译 APK。
+Deployment trigger
