@@ -43,4 +43,10 @@
 7. 若要在 APK 内使用 AI，在 App 设置里填入已部署的 Vercel 服务 HTTPS 域名；API key 只保存在 Vercel 服务端环境变量。
 
 注意：Capacitor Android 工程由 `npx cap add android` 生成；当前 ZIP 不包含 Android SDK、Gradle 缓存或签名密钥，也没有预编译 APK。
-Deployment trigger
+
+
+## 扩展版学习内容（v3）
+- 新增主题词汇库：按生活场景分类，支持中越双语搜索、筛选和逐词语音播放。
+- 新增生活句子库：覆盖问候社交、餐饮、购物、交通、住宿、工作、日常、医疗、电话、银行和紧急场景。
+- 新增抽词复习：显示中文释义、自评认识/不熟悉，并可循环复习。
+- 新增内容保存在 `content.js`；发音由设备 `vi-VN` 语音合成提供，口音取决于设备语音包。
